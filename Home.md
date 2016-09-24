@@ -2,9 +2,9 @@ Welcome to the neuralColor wiki!
 
 # How to get started?
 First get the following repositories: synaptic, socket.io, express:
-`npm install synaptic` 
-`npm install socket.io` 
-`npm install express` 
+`npm install synaptic 
+npm install socket.io
+npm install express` 
 
 # What now?
 Now you need to start the neural net. To do that type:
